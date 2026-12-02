@@ -41,18 +41,6 @@ The RTL is planned as modular SystemVerilog blocks:
 
 Module names may evolve through approved pull requests.
 
-## Evidence Strategy
-Evidence will be captured across three streams:
-- **Questa evidence:** simulation testbenches, waveforms, transcript logs.
-- **Quartus evidence:** compile reports, resource/timing summaries, pin assignments.
-- **FPGA run evidence:** photos/videos showing the game on VGA monitor with MM3772 identification.
-
-## MM3772 Identification Plan
-To maintain authorship traceability, `MM3772` will be included in:
-- top-level module/file naming and header comments,
-- commit and pull request narrative where appropriate,
-- evidence artifacts (screenshots/video titles, report notes, and log entries).
-
 ## Change-Management Workflow Summary
 Development will follow GitHub-based control:
 1. Create or refine a GitHub Issue for a scoped engineering task.
